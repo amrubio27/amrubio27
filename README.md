@@ -30,6 +30,15 @@
 
 ## Featured projects
 
+### 📡 [IoT Sensor Inventory](https://github.com/amrubio27/iot-sensor-inventory) · case study
+An Offline-First Kotlin Multiplatform + Compose Multiplatform app (Android/iOS) for registering IoT sensor nodes in the field, built at TIDOP. It uses Room as the source of truth, with background sync, MapLibre, Koin and Ktor, plus 345 tests and CI/CD. The code is private; the repository documents the architecture and my role.
+
+<p>
+  <img src="assets/iot/demo.gif" width="200" alt="IoT Sensor Inventory demo"/>
+  <img src="assets/iot/detail.png" width="200" alt="Node form with sensors"/>
+  <img src="assets/iot/map.png" width="200" alt="Map picker"/>
+</p>
+
 ### 🧪 [TestingAndroid](https://github.com/amrubio27/TestingAndroid)
 A supermarket app I use as a testing lab: unit, integration and UI tests (JUnit, MockK, Turbine, Coroutines Test, Compose UI Testing), Hilt, Retrofit and Room, with CI on GitHub Actions.
 
