@@ -49,9 +49,3 @@ A Kotlin Multiplatform + Compose Multiplatform app for Android and iOS that shar
 </p>
 
 > Most of my professional code (SIADEN, Nexacom, TIDOP) is in private repositories. The contribution graph includes that private activity.
-
-## GitHub stats
-
-<p>
-  <img src="https://github-readme-stats.vercel.app/api?username=amrubio27&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&theme=default" alt="GitHub stats" height="165"/>
-</p>
